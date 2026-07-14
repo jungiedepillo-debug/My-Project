@@ -1,0 +1,9 @@
+[
+    {
+        "id": 12,
+        "name": "parasatokmol",
+        "price": 15,
+        "stock": 100,
+        "expiration": "2028-10-25"
+    }
+]
